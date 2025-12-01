@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VMED 825 — Infection & Immunity IV (Syllabus)</title>
+  <!-- Tailwind CDN (Play CDN for prototyping) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small UI niceties for collapsed transition */
+    .collapsible-content { max-height: 0; overflow: hidden; transition: max-height 300ms ease; }
+    .collapsible-open { max-height: 2000px; }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-50 via-gray-50 to-blue-50 p-6 font-sans text-gray-800">
+  <div class="max-w-5xl mx-auto">
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-600 to-blue-700 text-white p-8 rounded-lg shadow-lg mb-6">
+      <h1 class="text-3xl font-bold mb-2">VMED 825</h1>
+      <h2 class="text-xl mb-4">Infection &amp; Immunity IV (Virology &amp; Clinical Microbiology)</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 10V3m10 7V3M5 21h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Spring 2026</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22h11A2.5 2.5 0 0 0 20 19.5V7H4v12.5zM8 3h8v4H8V3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>3 Credits</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Contact Card -->
+    <section class="bg-white p-6 rounded-lg shadow-md mb-6 border-l-4 border-blue-600">
+      <h3 class="text-xl font-bold text-gray-800 mb-4">Course Coordinator</h3>
+      <p class="font-semibold text-gray-800">Dr. Toufic Nashar</p>
+      <div class="mt-3 space-y-2 text-base text-gray-700">
+        <div class="flex items-center gap-2"><svg class="w-4 h-4 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M3 8l9 6 9-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><a href="mailto:tnashar@tuskegee.edu" class="hover:text-blue-600">tnashar@tuskegee.edu</a></div>
+        <div class="flex items-center gap-2"><svg class="w-4 h-4 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M22 16.92V21a1 1 0 0 1-1.1 1 19 19 0 0 1-8.9-3.1 19 19 0 0 1-6-6A19 19 0 0 1 2 3.1 1 1 0 0 1 3 2h4.09a1 1 0 0 1 1 .75l.83 3.85a1 1 0 0 1-.27.92L8.5 9.5a16 16 0 0 0 6 6l2.98-1.15a1 1 0 0 1 .92.27l3.85.83a1 1 0 0 1 .75 1V21z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>334-727-8366</span></div>
+        <div class="flex items-center gap-2"><svg class="w-4 h-4 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A403 Patterson Hall</span></div>
+      </div>
+    </section>
+
+    <!-- Meeting Times Card -->
+    <section class="bg-white p-6 rounded-lg shadow-md mb-6 border-l-4 border-gray-400">
+      <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+        <svg class="w-5 h-5 text-gray-600" viewBox="0 0 24 24" fill="none"><path d="M21 12A9 9 0 1 1 3 12a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 7v6l4 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Class Schedule
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-base text-gray-700">
+        <p><span class="font-semibold">Monday:</span> 1:00 PM - 2:00 PM</p>
+        <p><span class="font-semibold">Wednesday:</span> 11:00 AM - 12:00 PM</p>
+        <p><span class="font-semibold">Thursday:</span> 10:00 AM - 11:00 AM</p>
+        
+      </div>
+      <p class="mt-3 text-base text-gray-700"><span class="font-semibold">Location:</span> ROS 309</p>
+    </section>
+
+    <!-- Grading Breakdown -->
+    <section class="bg-white p-6 rounded-lg shadow-md mb-6 border-l-4 border-blue-400">
+      <h3 class="text-xl font-bold text-gray-800 mb-4">Grading Breakdown</h3>
+      <div class="space-y-2 text-base text-gray-700">
+        <div class="flex justify-between border-b pb-2"><span>Attendance</span><span class="font-semibold">5%</span></div>
+        <div class="flex justify-between border-b pb-2"><span>Block Exams (3 total)</span><span class="font-semibold">50%</span></div>
+        <div class="flex justify-between border-b pb-2"><span>Quizzes, Assays &amp; Class Participation</span><span class="font-semibold">15%</span></div>
+        <div class="flex justify-between border-b pb-2"><span>Final Exams</span><span class="font-semibold">30%</span></div>
+      </div>
+      <div class="mt-4 p-4 bg-blue-50 rounded">
+        <p class="text-sm text-gray-700"><strong>Grading Scale:</strong> A (90-100%) | B (80-89%) | C (70-79%) | D (60-69%) | F (0-59%)</p>
+      </div>
+    </section>
+
+    <!-- Collapsible Section Template -->
+    <div id="sections" class="space-y-4">
+
+      <!-- Course Description -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="desc">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Course Description</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="desc">
+          <p class="mb-3">This course places a significant focus on understanding the fundamental properties of viruses and their functions as agents causing diseases. The primary emphasis will be on conducting systematic examination of viral diseases in various domestic species.</p>
+          <p class="mb-3">The examination will cover key aspects such as clinical manifestations, pathogenesis, pathology, differential diagnosis, and methods for prevention and control.</p>
+          <p>The clinical segment involves in-depth discussions on Virology/Immunology clinical cases, practice questions related to NAVLE, diagnostic techniques, as well as collection, packaging, and transportation of infectious specimens.</p>
+          <p class="mt-3 text-sm italic">Prerequisites: VMED 810, VMED 819</p>
+        </div>
+      </article>
+
+      <!-- Course Learning Objectives -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="obj">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 7h7l-5.5 4 2 7L12 17l-6.5 3 2-7L2 9h7l3-7z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Course Learning Objectives</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="obj">
+          <ol class="list-decimal list-inside space-y-3">
+            <li>Appreciate the nature of viruses as microorganisms and disease-causing agents.</li>
+            <li>Use concepts of laboratory diagnostic tests and discuss their application in detection of viruses.</li>
+            <li>Discuss survival and elimination of viruses from the environment, and their detection in clinical samples.</li>
+            <li>Suggest best sampling procedures, packaging, storage and transportation of samples.</li>
+            <li>Explain mechanisms through which viruses cause disease and relate them to clinical presentations.</li>
+            <li>Discuss diagnostic tests and sampling methods as applied in clinical cases across multiple species.</li>
+            <li>Recognize common viral diseases of domestic and wild animals in the United States and those potentially imported from other countries.</li>
+            <li>Identify currently known viral agents of zoonoses and conditions that may promote emergence of new zoonotic diseases.</li>
+            <li>Communicate risk and potential outcomes of viral infection in domestic animals to clients.</li>
+            <li>Identify biosafety issues in clinical practice involving viral infection.</li>
+          </ol>
+        </div>
+      </article>
+
+      <!-- Required & Recommended Materials -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="mat">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Required &amp; Recommended Materials</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="mat">
+          <div class="space-y-4">
+            <div>
+              <h4 class="font-semibold text-gray-800 mb-2">Recommended Textbook:</h4>
+              <p class="mb-2"><strong>Fenner's Veterinary Virology</strong>, 4th or 5th edition<br/>N. James MacLachlan and Edward J. Dubovi (editors)<br/>Academic Press 2011, ISBN 978-0-12-375158-4</p>
+              <a href="https://www.sciencedirect.com/book/9780123751584/fenners-veterinary-virology" class="text-blue-600 hover:underline text-sm">Free view/download may be available via ScienceDirect</a>
+            </div>
+            <div>
+              <h4 class="font-semibold text-gray-800 mb-2">Additional Resources:</h4>
+              <ul class="list-disc list-inside space-y-1">
+                <li>The Merck Veterinary Manual (Online)</li>
+                <li>Zuku review questions</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Attendance Policy -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="att">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M9 11V3L4 6v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6l-5-3v8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Attendance Policy</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="att">
+          <p class="font-semibold text-gray-800">Students are expected to attend all classes regularly.</p>
+          <p><strong>Important:</strong> Students missing more than 10% of classes and labs can cause a "drop" in their letter grade for the course.</p>
+          <p>Consistent tardiness reflects lack of class interest and is considered a class absence. Students arriving after an exam has begun may not be permitted to sit for that exam.</p>
+          <p>Validation of absences must be provided to the instructor. <strong>The instructor has the right to accept or deny the justification.</strong></p>
+          <div class="bg-yellow-50 p-4 rounded mt-4">
+            <p class="font-semibold text-gray-800 mb-2">Makeup Examinations:</p>
+            <p class="text-sm">Makeup examinations are <strong>rarely given</strong>. Automatic excusals apply only in two situations: (1) preapproved absence for medical reasons, and (2) emergency medical absence with post-test written medical report.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Examination Policies -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="exam">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M21 8V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 13h18M3 17h18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Examination Policies</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="exam">
+          <p><strong>Format:</strong> All exams will be conducted on ExamSoft with predominantly multiple-choice questions.</p>
+          <p><strong>Four Major Exams:</strong> 3 block exams + 1 final exam</p>
+          <p class="text-red-700 font-semibold">Repeating exams is prohibited</p>
+          <p><strong>Cell Phone Policy:</strong> During examinations, all cell phones must be turned off (not silenced). Students are not allowed to take cell phones out during the examination. No headphones allowed during examination.</p>
+          <p><strong>Calculator Note:</strong> If a calculator is needed, cell phones cannot be used for this purpose.</p>
+          <div class="bg-blue-50 p-4 rounded mt-4">
+            <p class="font-semibold mb-2">Bonus Opportunity:</p>
+            <p class="text-sm">Students scoring <strong>93 (exact) and above</strong> in 2 exams (Virology Lecture and/or Clinical Microbiology) may drop any third exam (not the final). Their overall grade for the 3 exams will be the average or highest grade of the two earned.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Quizzes & Assignments -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="quiz">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M9 12h6M9 16h6M21 12v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Quizzes &amp; Assignments</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="quiz">
+          <p><strong>Pop Quizzes:</strong> May be given at instructor's discretion, either oral during class discussion or written. Usually scheduled on "lecture review" days.</p>
+          <p><strong>Case-Based Learning:</strong> Clinical case materials related to specific viral diseases will be used. Students may be required to make 5-minute presentations on cases.</p>
+          <p><strong>Group Assignments:</strong> Students might be required to submit assignments, usually done in groups.</p>
+          <p><strong>Canvas Discussion:</strong> Encouraged for questions to clarify lectures or related content.</p>
+          <p class="text-red-700 font-semibold">Failure to participate in a quiz without a legitimate excuse will result in a zero grade.</p>
+        </div>
+      </article>
+
+      <!-- Classroom Conduct -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="cond">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M3 7h18M7 7v10a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Classroom Conduct</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="cond">
+          <p class="font-semibold text-gray-800 mb-2">Students are expected to maintain professional standards:</p>
+          <ul class="list-disc list-inside space-y-2">
+            <li>Bring appropriate reference materials to each session</li>
+            <li>No loud or disruptive conduct; offenders may be asked to leave</li>
+            <li>Cell phones and pagers should be turned off or on vibrate (no audible signals)</li>
+            <li>Students may not leave classroom/laboratory to talk on cell phones during sessions</li>
+            <li>No eating, drinking, gum chewing, or tobacco products in classroom</li>
+            <li>All university buildings are smoke-free</li>
+            <li>No children, guests, or pets permitted in class</li>
+            <li>Dress should reflect professional standards</li>
+          </ul>
+          <p class="mt-4 text-sm italic">Note: During some Clinical Microbiology lectures, you may be asked to shut down/put away all communications including cell phones, iPad, and laptops to facilitate discussion.</p>
+        </div>
+      </article>
+
+      <!-- AI Usage Policy -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="ai">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">AI Usage Policy</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="ai">
+          <p class="mb-3">The use of AI in this course is <strong>permitted and encouraged</strong> as a learning tool.</p>
+          <div class="bg-yellow-50 p-4 rounded space-y-2">
+            <p><strong>Student Responsibilities:</strong></p>
+            <ul class="list-disc list-inside space-y-1 text-sm">
+              <li>You are solely responsible for verifying the accuracy of AI-generated information</li>
+              <li>Inaccuracies or "hallucinations" produced by AI may negatively impact your grade</li>
+              <li>AI should be used exclusively for studying and reviewing lectures</li>
+              <li>AI can be used to expand on lecture notes to enhance personal understanding</li>
+            </ul>
+            <p class="mt-3 text-sm font-semibold">Students cannot use AI-generated content to challenge the accuracy or validity of lectures or notes provided by instructors.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Study Recommendations -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="study">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 7h20M2 17h20" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Study Recommendations</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="study">
+          <ol class="list-decimal list-inside space-y-2">
+            <li>Read and understand basic information presented in lectures <strong>prior to lecture sessions</strong></li>
+            <li>Type extra information from discussions onto PowerPoint slides when permitted</li>
+            <li>Attempt to grasp basic concepts and classify information during classroom sessions</li>
+            <li>Review material presented during each class session as soon as possible after the session ends</li>
+            <li>Review material before the next scheduled class session</li>
+            <li>Be punctual and remain in class until the session ends</li>
+            <li>Consult with your instructor if problems are encountered</li>
+          </ol>
+          <div class="bg-red-50 p-4 rounded mt-4">
+            <p class="font-semibold text-red-800">Students who do not review material regularly and leave studying until just before the exam will likely have trouble in the exams.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Competency Requirements -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="comp">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 7h7l-5.5 4 2 7L12 17l-6.5 3 2-7L2 9h7l3-7z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Competency Requirements</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="comp">
+          <p class="mb-3 font-semibold text-gray-800">All students are expected to develop at least an upper C grade level (≥75%).</p>
+          <div class="bg-red-50 p-4 rounded">
+            <p class="mb-2">Students who score less than <strong>70%</strong> in any exam, quiz, or assignment are required to meet with the course coordinator.</p>
+            <p class="font-semibold text-red-800">Repeat failure to achieve at least 70% in any of these tasks may prevent the student from continuing the course.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Appeals Process -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="appeal">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Appeals Process</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="appeal">
+          <p>You have the right to appeal the grading of any exam question to the course coordinator.</p>
+          <p><strong>Timeline:</strong> Appeals should be submitted within <strong>48 hours</strong> of the return and discussion of the exam.</p>
+          <p>You will have the opportunity to review your final grade in the course prior to its submission to the Office of the Registrar.</p>
+          <p class="font-semibold text-red-700">This MUST be done prior to the deadline for grade submission posted by the Registrar. All grades will be submitted on time and will be final.</p>
+          <p><strong>Grading Errors:</strong> Errors in scoring test items must be reported to the instructor within 2 days after the examination is returned.</p>
+        </div>
+      </article>
+
+      <!-- Disability Accommodations -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="ada">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Disability Accommodations</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="ada">
+          <p>Tuskegee University is committed to campus access in accordance with Title II of the Americans with Disabilities Act and Section 504 of the Vocational Rehabilitation Act of 1973.</p>
+          <div class="bg-gray-50 p-4 rounded">
+            <p class="mb-2"><strong>ADA Compliance Director:</strong> Steven McCray</p>
+            <p class="mb-1"><strong>Phone:</strong> 334-724-4343</p>
+            <p class="mb-3"><strong>Email:</strong> <a href="mailto:smccrary@tuskegee.edu" class="text-blue-600 hover:underline">smccrary@tuskegee.edu</a></p>
+            <a href="https://www.tuskegee.edu/office-of-ada-compliance" class="text-blue-600 hover:underline text-sm">Visit Office of ADA Compliance Website</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Title IX Statement -->
+      <article class="mb-4 border border-gray-300 rounded-lg overflow-hidden bg-white shadow-sm">
+        <button class="w-full px-6 py-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-gray-50 hover:from-blue-100 hover:to-gray-100 transition-colors" data-toggle="titleix">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 1 0 0 20" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 class="text-lg font-semibold text-gray-800">Title IX Statement</h3>
+          </div>
+          <svg class="w-5 h-5 text-gray-600 icon-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="px-6 py-4 text-base text-gray-700 collapsible-content" data-content="titleix">
+          <p>Tuskegee University is committed to a policy of nondiscrimination and equal opportunity for all persons regardless of race, sex, color, religion, creed, national origin or ancestry, age, marital status, sexual orientation, disability, or Vietnam-era veteran status.</p>
+          <p>The University has developed policies and procedures which prohibit discrimination, sexual harassment/misconduct, and retaliation in compliance with Title IX.</p>
+          <div class="bg-gray-50 p-4 rounded space-y-2">
+            <p class="font-semibold">Report Incidents:</p>
+            <a href="https://cm.maxient.com/reportingform.php?TuskegeeUniv&layout_id=12" class="text-blue-600 hover:underline block text-sm mb-3">Online Reporting Form</a>
+            <a href="https://www.tuskegee.edu/student-life/title-ix" class="text-blue-600 hover:underline block text-sm">More Information on Title IX at Tuskegee</a>
+          </div>
+        </div>
+      </article>
+
+    </div> <!-- /sections -->
+
+    <!-- Footer -->
+    <footer class="mt-8 p-4 bg-gray-100 rounded text-center text-sm text-gray-600">
+      <p class="italic">This syllabus is subject to change with advanced notice. Last updated: Spring 2026</p>
+    </footer>
+
+  </div>
+
+  <script>
+    // Simple collapsible behavior
+    document.querySelectorAll('[data-toggle]').forEach(btn => {
+      const key = btn.getAttribute('data-toggle');
+      const content = document.querySelector('[data-content="' + key + '"]');
+      const chevron = btn.querySelector('.icon-chevron');
+
+      // default closed
+      content.classList.remove('collapsible-open');
+
+      btn.addEventListener('click', () => {
+        const isOpen = content.classList.contains('collapsible-open');
+        if (isOpen) {
+          content.classList.remove('collapsible-open');
+          chevron.style.transform = '';
+        } else {
+          content.classList.add('collapsible-open');
+          chevron.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+
+    // Optionally open the first two sections
+    const firstTwo = ['desc','obj'];
+    firstTwo.forEach(k => {
+      const el = document.querySelector('[data-content="'+k+'"]');
+      if (el) {
+        el.classList.add('collapsible-open');
+        const btn = document.querySelector('[data-toggle="'+k+'"]');
+        if (btn) btn.querySelector('.icon-chevron').style.transform = 'rotate(180deg)';
+      }
+    });
+  </script>
+</body>
+</html>
